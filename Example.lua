@@ -1,4 +1,4 @@
-local repo = "https://raw.githubusercontent.com/yenkgg/UE-Linoria-Lib/main/"
+local repo = "https://raw.githubusercontent.com/yuuhfrankiefrank-svg/UE-LION/main/"
 
 local Library = loadstring(game:HttpGet(repo .. "Library.lua"))()
 local ThemeManager = loadstring(game:HttpGet(repo .. "addons/ThemeManager.lua"))()
